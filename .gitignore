@@ -1,0 +1,20 @@
+﻿# Arquivos privados
+.env
+.env.*
+
+# Java / Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+!.env.example
